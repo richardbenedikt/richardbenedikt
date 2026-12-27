@@ -2,7 +2,7 @@ name: Update weather
 
 on:
   schedule:
-    # Four times a day (UTC). Forgejo really runs every hour if told so.
+    # Four times a day (UTC).
     - cron: '17 5,11,17,23 * * *'
   workflow_dispatch:
 
